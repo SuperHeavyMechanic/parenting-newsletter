@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 230" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+  <rect width="560" height="230" fill="#F3F0E9" rx="10"/>
+
+  <!-- Title -->
+  <text x="280" y="26" text-anchor="middle" font-size="13" font-weight="bold" fill="#2F332E">Why Iron Matters at 6 Months</text>
+  <text x="280" y="43" text-anchor="middle" font-size="10.5" fill="#555A52">Babies are born with iron stores from their mother. These deplete over the first 6 months.</text>
+
+  <!-- Axes -->
+  <!-- Y axis -->
+  <line x1="70" y1="58" x2="70" y2="168" stroke="#8E8A80" stroke-width="1.5"/>
+  <!-- X axis -->
+  <line x1="70" y1="168" x2="510" y2="168" stroke="#8E8A80" stroke-width="1.5"/>
+
+  <!-- Y axis label -->
+  <text x="20" y="90" font-size="9.5" fill="#8E8A80" transform="rotate(-90,20,118)">Iron stores</text>
+  <text x="38" y="68" text-anchor="middle" font-size="9" fill="#8E8A80">High</text>
+  <text x="38" y="168" text-anchor="middle" font-size="9" fill="#8E8A80">Low</text>
+
+  <!-- X axis labels (months) -->
+  <text x="70" y="183" text-anchor="middle" font-size="9.5" fill="#555A52">Birth</text>
+  <text x="145" y="183" text-anchor="middle" font-size="9.5" fill="#555A52">1 mo</text>
+  <text x="220" y="183" text-anchor="middle" font-size="9.5" fill="#555A52">2 mo</text>
+  <text x="295" y="183" text-anchor="middle" font-size="9.5" fill="#555A52">3 mo</text>
+  <text x="370" y="183" text-anchor="middle" font-size="9.5" fill="#555A52">4 mo</text>
+  <text x="445" y="183" text-anchor="middle" font-size="9.5" fill="#555A52">5 mo</text>
+  <text x="510" y="183" text-anchor="middle" font-size="9.5" fill="#8E6A43" font-weight="bold">6 mo ★</text>
+
+  <!-- Iron depletion curve (smooth path from high to low) -->
+  <path d="M70,68 C100,70 130,80 145,88 C175,105 215,118 220,120 C265,135 310,145 370,152 C410,157 450,162 510,166"
+        fill="none" stroke="#C79A6B" stroke-width="3"/>
+
+  <!-- Shaded area under curve -->
+  <path d="M70,68 C100,70 130,80 145,88 C175,105 215,118 220,120 C265,135 310,145 370,152 C410,157 450,162 510,166 L510,168 L70,168 Z"
+        fill="#C79A6B" opacity="0.15"/>
+
+  <!-- Josh's current position marker -->
+  <circle cx="445" cy="162" r="5" fill="#566E58"/>
+  <text x="445" y="155" text-anchor="middle" font-size="9" fill="#566E58" font-weight="bold">Josh now</text>
+
+  <!-- 6-month marker + action arrow -->
+  <line x1="510" y1="166" x2="510" y2="78" stroke="#8E6A43" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="510" y="74" text-anchor="middle" font-size="9.5" fill="#8E6A43" font-weight="bold">Start iron-rich</text>
+  <text x="510" y="86" text-anchor="middle" font-size="9.5" fill="#8E6A43" font-weight="bold">first foods</text>
+
+  <!-- Legend -->
+  <rect x="80" y="195" width="12" height="12" rx="2" fill="#C79A6B" opacity="0.5"/>
+  <text x="98" y="205" font-size="9.5" fill="#555A52">Iron stores (from maternal transfer at birth)</text>
+  <circle cx="295" cy="201" r="5" fill="#566E58"/>
+  <text x="306" y="205" font-size="9.5" fill="#555A52">Josh at 21 weeks</text>
+
+  <!-- Analogy -->
+  <text x="280" y="221" text-anchor="middle" font-size="9" fill="#ABA79D" font-style="italic">Like a phone battery: fully charged at birth, needs recharging at 6 months via food.</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 230" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+  <rect width="560" height="230" fill="#F3F0E9" rx="10"/>
+
+  <!-- Title -->
+  <text x="280" y="26" text-anchor="middle" font-size="13" font-weight="bold" fill="#2F332E">Complementary Feeding — Solids Don't Replace Milk</text>
+
+  <!-- Phase 1: Now (21 weeks) -->
+  <rect x="30" y="40" width="150" height="145" rx="8" fill="#EEF2EA"/>
+  <text x="105" y="60" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#566E58">NOW</text>
+  <text x="105" y="73" text-anchor="middle" font-size="9.5" fill="#555A52">21 weeks</text>
+  <!-- Single circle = 100% milk -->
+  <circle cx="105" cy="120" r="42" fill="#7F9C81" opacity="0.7"/>
+  <text x="105" y="115" text-anchor="middle" font-size="10" fill="#fff" font-weight="bold">Breast milk</text>
+  <text x="105" y="129" text-anchor="middle" font-size="10" fill="#fff" font-weight="bold">or formula</text>
+  <text x="105" y="142" text-anchor="middle" font-size="9" fill="#EEF2EA">100% of nutrition</text>
+  <text x="105" y="174" text-anchor="middle" font-size="9.5" fill="#555A52">All nutrition from milk</text>
+
+  <!-- Arrow -->
+  <line x1="195" y1="113" x2="225" y2="113" stroke="#8E8A80" stroke-width="2"/>
+  <polygon points="225,113 215,107 215,119" fill="#8E8A80"/>
+  <text x="210" y="107" text-anchor="middle" font-size="9" fill="#8E8A80">6 mo</text>
+
+  <!-- Phase 2: Starting solids (6 months) -->
+  <rect x="230" y="40" width="150" height="145" rx="8" fill="#F7EEE3"/>
+  <text x="305" y="60" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#8E6A43">STARTING SOLIDS</text>
+  <text x="305" y="73" text-anchor="middle" font-size="9.5" fill="#555A52">~6 months</text>
+  <!-- Large circle = milk, small circle = solids -->
+  <circle cx="295" cy="118" r="38" fill="#7F9C81" opacity="0.7"/>
+  <text x="295" y="113" text-anchor="middle" font-size="9.5" fill="#fff" font-weight="bold">Milk still</text>
+  <text x="295" y="126" text-anchor="middle" font-size="9.5" fill="#fff" font-weight="bold">primary</text>
+  <circle cx="332" cy="130" r="17" fill="#C79A6B" opacity="0.9"/>
+  <text x="332" y="127" text-anchor="middle" font-size="8.5" fill="#fff" font-weight="bold">Solids</text>
+  <text x="332" y="137" text-anchor="middle" font-size="8" fill="#fff">added</text>
+  <text x="305" y="174" text-anchor="middle" font-size="9.5" fill="#555A52">Solids add, not replace</text>
+
+  <!-- Arrow -->
+  <line x1="395" y1="113" x2="425" y2="113" stroke="#8E8A80" stroke-width="2"/>
+  <polygon points="425,113 415,107 415,119" fill="#8E8A80"/>
+  <text x="410" y="107" text-anchor="middle" font-size="9" fill="#8E8A80">9–12 mo</text>
+
+  <!-- Phase 3: Growing share (9-12 months) -->
+  <rect x="430" y="40" width="110" height="145" rx="8" fill="#EEF2EA"/>
+  <text x="485" y="60" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#566E58">GROWING</text>
+  <text x="485" y="73" text-anchor="middle" font-size="9.5" fill="#555A52">9–12 months</text>
+  <circle cx="480" cy="115" r="28" fill="#7F9C81" opacity="0.5"/>
+  <text x="480" y="118" text-anchor="middle" font-size="8.5" fill="#fff" font-weight="bold">Milk</text>
+  <circle cx="490" cy="130" r="22" fill="#C79A6B" opacity="0.85"/>
+  <text x="490" y="133" text-anchor="middle" font-size="8.5" fill="#fff" font-weight="bold">Solids</text>
+  <text x="485" y="174" text-anchor="middle" font-size="9.5" fill="#555A52">Balance shifts</text>
+
+  <!-- Bottom note -->
+  <rect x="30" y="193" width="500" height="26" rx="5" fill="#fff" opacity="0.6"/>
+  <text x="280" y="208" text-anchor="middle" font-size="10" fill="#2F332E">The CDC and Mayo Clinic both emphasise: milk remains the main nutrition source through the first year.</text>
+  <text x="280" y="221" text-anchor="middle" font-size="9" fill="#ABA79D" font-style="italic">Analogy: solids are side dishes — breast milk or formula stays the main course all year.</text>
+</svg>

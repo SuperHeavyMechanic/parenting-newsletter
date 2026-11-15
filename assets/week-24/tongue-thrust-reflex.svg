@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+  <rect width="560" height="220" fill="#F3F0E9" rx="10"/>
+
+  <!-- Title -->
+  <text x="280" y="26" text-anchor="middle" font-size="13" font-weight="bold" fill="#2F332E">Tongue-Thrust Reflex: When Does It Fade?</text>
+
+  <!-- LEFT PANEL: Before (3-5 months) -->
+  <rect x="20" y="38" width="240" height="160" rx="8" fill="#EEF2EA"/>
+  <text x="140" y="60" text-anchor="middle" font-size="11" font-weight="bold" fill="#566E58" letter-spacing="1">BEFORE — 3–5 MONTHS</text>
+
+  <!-- Mouth cross-section (before) -->
+  <!-- Lips -->
+  <ellipse cx="140" cy="110" rx="52" ry="20" fill="none" stroke="#C79A6B" stroke-width="2.5"/>
+  <!-- Tongue pushing forward (out of mouth) -->
+  <ellipse cx="145" cy="118" rx="30" ry="13" fill="#C79A6B" opacity="0.7"/>
+  <polygon points="155,110 175,100 160,105" fill="#C79A6B" opacity="0.9"/>
+  <!-- Arrow showing rejection -->
+  <line x1="175" y1="105" x2="205" y2="92" stroke="#8E6A43" stroke-width="2" stroke-dasharray="4,3"/>
+  <polygon points="205,92 196,97 198,88" fill="#8E6A43"/>
+  <!-- Spoon going in -->
+  <rect x="68" y="107" width="38" height="6" rx="3" fill="#7F9C81"/>
+  <ellipse cx="66" cy="110" rx="10" ry="6" fill="#7F9C81"/>
+  <!-- Label -->
+  <text x="210" y="90" font-size="9.5" fill="#8E6A43" font-style="italic">pushed out</text>
+  <text x="140" y="168" text-anchor="middle" font-size="10.5" fill="#555A52">Tongue pushes food forward.</text>
+  <text x="140" y="183" text-anchor="middle" font-size="10.5" fill="#555A52">Baby is not ready yet.</text>
+  <!-- Think of it as: -->
+  <text x="140" y="196" text-anchor="middle" font-size="9" fill="#8E8A80" font-style="italic">Like a door that swings open outward</text>
+
+  <!-- RIGHT PANEL: After (6+ months) -->
+  <rect x="300" y="38" width="240" height="160" rx="8" fill="#F7EEE3"/>
+  <text x="420" y="60" text-anchor="middle" font-size="11" font-weight="bold" fill="#8E6A43" letter-spacing="1">AFTER — 6+ MONTHS</text>
+
+  <!-- Mouth cross-section (after) -->
+  <ellipse cx="420" cy="110" rx="52" ry="20" fill="none" stroke="#C79A6B" stroke-width="2.5"/>
+  <!-- Tongue flat (accepting) -->
+  <ellipse cx="418" cy="122" rx="30" ry="10" fill="#C79A6B" opacity="0.5"/>
+  <!-- Spoon going in, food being accepted -->
+  <rect x="348" y="107" width="38" height="6" rx="3" fill="#7F9C81"/>
+  <ellipse cx="346" cy="110" rx="10" ry="6" fill="#7F9C81"/>
+  <!-- Arrow showing acceptance -->
+  <line x1="395" y1="108" x2="430" y2="108" stroke="#566E58" stroke-width="2"/>
+  <polygon points="430,108 421,103 421,113" fill="#566E58"/>
+  <!-- Label -->
+  <text x="420" y="168" text-anchor="middle" font-size="10.5" fill="#555A52">Tongue moves back to swallow.</text>
+  <text x="420" y="183" text-anchor="middle" font-size="10.5" fill="#555A52">Baby can accept purees.</text>
+  <text x="420" y="196" text-anchor="middle" font-size="9" fill="#8E8A80" font-style="italic">Door now swings inward — ready!</text>
+
+  <!-- Bottom analogy note -->
+  <text x="280" y="214" text-anchor="middle" font-size="9" fill="#ABA79D">Analogy: the reflex is a gate. When it fades, the gate swings open for first foods.</text>
+</svg>
