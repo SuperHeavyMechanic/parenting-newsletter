@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 340" width="500" height="340" font-family="Helvetica Neue,Helvetica,Arial,sans-serif">
+  <!-- Background -->
+  <rect width="500" height="340" fill="#F3F0E9" rx="12"/>
+
+  <!-- Title -->
+  <text x="250" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#2F332E">Prone Extension (Tummy-Time Push-Up)</text>
+
+  <!-- BEFORE section -->
+  <text x="125" y="60" text-anchor="middle" font-size="13" fill="#8E6A43" font-weight="bold">Before (forearm prop)</text>
+  <text x="125" y="76" text-anchor="middle" font-size="11" fill="#8E8A80">newborn–4 months</text>
+
+  <!-- Floor -->
+  <line x1="30" y1="210" x2="220" y2="210" stroke="#C79A6B" stroke-width="2"/>
+
+  <!-- Baby on forearms (before) -->
+  <!-- Body lying flat -->
+  <ellipse cx="130" cy="195" rx="70" ry="16" fill="#EEF2EA" stroke="#566E58" stroke-width="2"/>
+  <!-- Head lifted slightly -->
+  <circle cx="75" cy="178" r="22" fill="#F7EEE3" stroke="#C79A6B" stroke-width="2"/>
+  <!-- Left arm/forearm on ground -->
+  <line x1="90" y1="192" x2="60" y2="210" stroke="#566E58" stroke-width="7" stroke-linecap="round"/>
+  <!-- Right arm/forearm on ground -->
+  <line x1="110" y1="193" x2="100" y2="210" stroke="#566E58" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Angle indicator - small -->
+  <text x="68" y="230" text-anchor="middle" font-size="11" fill="#566E58">elbows bent</text>
+  <!-- Arrow showing height off floor -->
+  <line x1="55" y1="178" x2="55" y2="210" stroke="#8E6A43" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <text x="40" y="197" text-anchor="middle" font-size="10" fill="#8E6A43">low</text>
+
+  <!-- AFTER section -->
+  <text x="375" y="60" text-anchor="middle" font-size="13" fill="#566E58" font-weight="bold">After (straight-arm push-up)</text>
+  <text x="375" y="76" text-anchor="middle" font-size="11" fill="#8E8A80">5–6 months (CDC milestone)</text>
+
+  <!-- Floor -->
+  <line x1="280" y1="210" x2="470" y2="210" stroke="#C79A6B" stroke-width="2"/>
+
+  <!-- Baby on straight arms (after) -->
+  <!-- Body lifted -->
+  <ellipse cx="385" cy="180" rx="70" ry="16" fill="#EEF2EA" stroke="#566E58" stroke-width="2.5"/>
+  <!-- Head lifted high -->
+  <circle cx="330" cy="148" r="22" fill="#F7EEE3" stroke="#C79A6B" stroke-width="2.5"/>
+  <!-- Left arm straight -->
+  <line x1="345" y1="175" x2="315" y2="210" stroke="#566E58" stroke-width="7" stroke-linecap="round"/>
+  <!-- Right arm straight -->
+  <line x1="365" y1="175" x2="355" y2="210" stroke="#566E58" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Angle indicator -->
+  <text x="318" y="230" text-anchor="middle" font-size="11" fill="#566E58">arms straight</text>
+  <!-- Arrow showing height off floor -->
+  <line x1="305" y1="148" x2="305" y2="210" stroke="#8E6A43" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <text x="290" y="183" text-anchor="middle" font-size="10" fill="#8E6A43">high</text>
+
+  <!-- Divider -->
+  <line x1="250" y1="55" x2="250" y2="240" stroke="#C79A6B" stroke-width="1.5" stroke-dasharray="6,4" opacity="0.6"/>
+
+  <!-- Progress arrow between panels -->
+  <path d="M 230 150 L 270 150" stroke="#566E58" stroke-width="2.5" marker-end="url(#arrow)" fill="none"/>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M 0 0 L 6 3 L 0 6 Z" fill="#566E58"/>
+    </marker>
+  </defs>
+
+  <!-- Analogy text -->
+  <rect x="30" y="255" width="440" height="36" fill="#EEF2EA" rx="6"/>
+  <text x="250" y="270" text-anchor="middle" font-size="11" fill="#2F332E" font-style="italic">Like the difference between a plank on your elbows vs a full push-up —</text>
+  <text x="250" y="284" text-anchor="middle" font-size="11" fill="#2F332E" font-style="italic">straight arms = more strength, more lift, same muscles that power sitting.</text>
+
+  <!-- CDC badge -->
+  <rect x="318" y="90" width="142" height="22" fill="#566E58" rx="6"/>
+  <text x="389" y="105" text-anchor="middle" font-size="10" fill="#FFFFFF" font-weight="bold">CDC 6-month milestone ✓</text>
+</svg>

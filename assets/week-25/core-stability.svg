@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320" width="500" height="320" font-family="Helvetica Neue,Helvetica,Arial,sans-serif">
+  <!-- Background -->
+  <rect width="500" height="320" fill="#F3F0E9" rx="12"/>
+
+  <!-- Title -->
+  <text x="250" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#2F332E">Core Stability: The Spine's Support System</text>
+
+  <!-- Spine (central column) -->
+  <rect x="232" y="55" width="36" height="180" fill="#EEF2EA" stroke="#566E58" stroke-width="2.5" rx="8"/>
+  <text x="250" y="97" text-anchor="middle" font-size="10" fill="#566E58" font-weight="bold">SPINE</text>
+
+  <!-- Vertebrae segments -->
+  <line x1="232" y1="90" x2="268" y2="90" stroke="#566E58" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <line x1="232" y1="115" x2="268" y2="115" stroke="#566E58" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <line x1="232" y1="140" x2="268" y2="140" stroke="#566E58" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <line x1="232" y1="165" x2="268" y2="165" stroke="#566E58" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <line x1="232" y1="190" x2="268" y2="190" stroke="#566E58" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <line x1="232" y1="215" x2="268" y2="215" stroke="#566E58" stroke-width="1.5" stroke-dasharray="3,2"/>
+
+  <!-- Left muscle cables (strengthening) -->
+  <line x1="232" y1="68" x2="140" y2="80" stroke="#C79A6B" stroke-width="4" stroke-linecap="round"/>
+  <line x1="232" y1="90" x2="130" y2="110" stroke="#C79A6B" stroke-width="4" stroke-linecap="round"/>
+  <line x1="232" y1="140" x2="125" y2="145" stroke="#C79A6B" stroke-width="4" stroke-linecap="round"/>
+  <line x1="232" y1="190" x2="130" y2="195" stroke="#C79A6B" stroke-width="4" stroke-linecap="round"/>
+  <line x1="232" y1="230" x2="140" y2="240" stroke="#C79A6B" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Right muscle cables (strengthening) -->
+  <line x1="268" y1="68" x2="360" y2="80" stroke="#C79A6B" stroke-width="4" stroke-linecap="round"/>
+  <line x1="268" y1="90" x2="370" y2="110" stroke="#C79A6B" stroke-width="4" stroke-linecap="round"/>
+  <line x1="268" y1="140" x2="375" y2="145" stroke="#C79A6B" stroke-width="4" stroke-linecap="round"/>
+  <line x1="268" y1="190" x2="370" y2="195" stroke="#C79A6B" stroke-width="4" stroke-linecap="round"/>
+  <line x1="268" y1="230" x2="360" y2="240" stroke="#C79A6B" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Left muscle label -->
+  <rect x="60" y="145" width="80" height="22" fill="#F7EEE3" rx="6"/>
+  <text x="100" y="160" text-anchor="middle" font-size="11" fill="#8E6A43" font-weight="bold">core muscles</text>
+
+  <!-- Right muscle label -->
+  <rect x="360" y="145" width="80" height="22" fill="#F7EEE3" rx="6"/>
+  <text x="400" y="160" text-anchor="middle" font-size="11" fill="#8E6A43" font-weight="bold">core muscles</text>
+
+  <!-- Upward arrow (stability) -->
+  <path d="M 250 48 L 250 30" stroke="#566E58" stroke-width="2.5" marker-end="url(#arrowUp)" fill="none"/>
+  <defs>
+    <marker id="arrowUp" markerWidth="8" markerHeight="8" refX="4" refY="6" orient="auto">
+      <path d="M 0 6 L 4 0 L 8 6 Z" fill="#566E58"/>
+    </marker>
+  </defs>
+  <text x="250" y="22" text-anchor="middle" font-size="11" fill="#566E58">upright posture</text>
+
+  <!-- Floor -->
+  <line x1="60" y1="250" x2="440" y2="250" stroke="#C79A6B" stroke-width="2"/>
+
+  <!-- Tummy time note -->
+  <rect x="80" y="258" width="340" height="20" fill="#EEF2EA" rx="5"/>
+  <text x="250" y="272" text-anchor="middle" font-size="11" fill="#566E58" font-weight="bold">Tummy time builds these cables — session by session</text>
+
+  <!-- Analogy text -->
+  <rect x="30" y="282" width="440" height="30" fill="#F3F0E9" rx="4"/>
+  <text x="250" y="296" text-anchor="middle" font-size="11" fill="#8E8A80" font-style="italic">Like tension cables on a suspension bridge: the spine is the tower,</text>
+  <text x="250" y="308" text-anchor="middle" font-size="11" fill="#8E8A80" font-style="italic">the muscles are the cables that keep it from falling over.</text>
+</svg>

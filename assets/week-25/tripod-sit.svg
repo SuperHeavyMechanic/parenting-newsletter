@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320" width="500" height="320" font-family="Helvetica Neue,Helvetica,Arial,sans-serif">
+  <!-- Background -->
+  <rect width="500" height="320" fill="#F3F0E9" rx="12"/>
+
+  <!-- Title -->
+  <text x="250" y="32" text-anchor="middle" font-size="16" font-weight="bold" fill="#2F332E">Tripod Sitting</text>
+  <text x="250" y="52" text-anchor="middle" font-size="12" fill="#8E8A80">Three contact points create a stable base</text>
+
+  <!-- Floor line -->
+  <line x1="60" y1="250" x2="440" y2="250" stroke="#C79A6B" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="250" y="270" text-anchor="middle" font-size="11" fill="#8E6A43">floor</text>
+
+  <!-- Baby body (simplified seated figure) -->
+  <!-- Torso -->
+  <ellipse cx="250" cy="185" rx="38" ry="50" fill="#EEF2EA" stroke="#566E58" stroke-width="2"/>
+  <!-- Head -->
+  <circle cx="250" cy="120" r="32" fill="#F7EEE3" stroke="#C79A6B" stroke-width="2"/>
+  <!-- Face - simple smile -->
+  <circle cx="241" cy="116" r="3" fill="#8E6A43"/>
+  <circle cx="259" cy="116" r="3" fill="#8E6A43"/>
+  <path d="M 241 128 Q 250 136 259 128" stroke="#8E6A43" stroke-width="2" fill="none"/>
+
+  <!-- Left arm reaching to floor (contact point 1) -->
+  <path d="M 220 175 Q 175 205 160 248" stroke="#566E58" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <circle cx="160" cy="250" r="10" fill="#C79A6B" stroke="#566E58" stroke-width="2"/>
+  <text x="140" y="295" text-anchor="middle" font-size="11" fill="#566E58" font-weight="bold">Hand 1</text>
+
+  <!-- Right arm reaching to floor (contact point 2) -->
+  <path d="M 280 175 Q 325 205 340 248" stroke="#566E58" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <circle cx="340" cy="250" r="10" fill="#C79A6B" stroke="#566E58" stroke-width="2"/>
+  <text x="360" y="295" text-anchor="middle" font-size="11" fill="#566E58" font-weight="bold">Hand 2</text>
+
+  <!-- Bottom / seat (contact point 3) -->
+  <ellipse cx="250" cy="248" rx="30" ry="12" fill="#C79A6B" stroke="#8E6A43" stroke-width="2"/>
+  <text x="250" y="295" text-anchor="middle" font-size="11" fill="#8E6A43" font-weight="bold">Bottom</text>
+
+  <!-- Tripod label lines -->
+  <line x1="160" y1="250" x2="250" y2="248" stroke="#8E6A43" stroke-width="1" stroke-dasharray="4,3" opacity="0.5"/>
+  <line x1="340" y1="250" x2="250" y2="248" stroke="#8E6A43" stroke-width="1" stroke-dasharray="4,3" opacity="0.5"/>
+
+  <!-- Analogy text -->
+  <rect x="40" y="300" width="420" height="16" fill="#F3F0E9" rx="4"/>
+  <text x="250" y="312" text-anchor="middle" font-size="11" fill="#8E8A80" font-style="italic">Like a camera tripod — 3 contact points create a stable base</text>
+</svg>
