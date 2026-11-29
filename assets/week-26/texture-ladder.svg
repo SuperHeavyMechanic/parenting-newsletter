@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+  <!-- Background -->
+  <rect width="560" height="320" rx="12" fill="#FFFDF9"/>
+  <text x="280" y="34" text-anchor="middle" font-size="15" font-weight="bold" fill="#2F332E">Texture Ladder: From First Bite to Soft Lumps</text>
+  <text x="280" y="52" text-anchor="middle" font-size="11" fill="#8E8A80">Progress slowly — there is no rush. Each step builds oral motor skills.</text>
+
+  <!-- Step 1: Smooth puree -->
+  <rect x="40" y="72" width="140" height="90" rx="8" fill="#EEF2EA" stroke="#7F9C81" stroke-width="1.5"/>
+  <text x="110" y="100" text-anchor="middle" font-size="11" font-weight="bold" fill="#566E58">Stage 1</text>
+  <text x="110" y="116" text-anchor="middle" font-size="13" font-weight="bold" fill="#2F332E">Smooth Puree</text>
+  <text x="110" y="132" text-anchor="middle" font-size="10" fill="#555A52">~6 months</text>
+  <text x="110" y="148" text-anchor="middle" font-size="10" fill="#555A52">Silky, no lumps</text>
+  <!-- Bowl icon (simple circle) -->
+  <ellipse cx="110" cy="170" rx="20" ry="8" fill="#C79A6B" opacity="0.4"/>
+  <path d="M90 162 Q110 174 130 162" fill="none" stroke="#C79A6B" stroke-width="2"/>
+
+  <!-- Arrow 1 -->
+  <path d="M182 117 L208 117" stroke="#C79A6B" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 2: Mashed -->
+  <rect x="210" y="72" width="140" height="90" rx="8" fill="#F7EEE3" stroke="#C79A6B" stroke-width="1.5"/>
+  <text x="280" y="100" text-anchor="middle" font-size="11" font-weight="bold" fill="#8E6A43">Stage 2</text>
+  <text x="280" y="116" text-anchor="middle" font-size="13" font-weight="bold" fill="#2F332E">Mashed / Lumpy</text>
+  <text x="280" y="132" text-anchor="middle" font-size="10" fill="#555A52">~7–8 months</text>
+  <text x="280" y="148" text-anchor="middle" font-size="10" fill="#555A52">Fork-mashed texture</text>
+  <!-- Fork icon rough -->
+  <line x1="275" y1="158" x2="275" y2="180" stroke="#C79A6B" stroke-width="1.5"/>
+  <line x1="280" y1="158" x2="280" y2="180" stroke="#C79A6B" stroke-width="1.5"/>
+  <line x1="285" y1="158" x2="285" y2="180" stroke="#C79A6B" stroke-width="1.5"/>
+  <path d="M274 158 Q280 154 286 158" fill="none" stroke="#C79A6B" stroke-width="1.5"/>
+
+  <!-- Arrow 2 -->
+  <path d="M352 117 L378 117" stroke="#C79A6B" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 3: Soft pieces -->
+  <rect x="380" y="72" width="140" height="90" rx="8" fill="#EEF2EA" stroke="#7F9C81" stroke-width="1.5"/>
+  <text x="450" y="100" text-anchor="middle" font-size="11" font-weight="bold" fill="#566E58">Stage 3</text>
+  <text x="450" y="116" text-anchor="middle" font-size="13" font-weight="bold" fill="#2F332E">Soft Pieces</text>
+  <text x="450" y="132" text-anchor="middle" font-size="10" fill="#555A52">~9–10 months</text>
+  <text x="450" y="148" text-anchor="middle" font-size="10" fill="#555A52">Pea-sized, squishable</text>
+  <!-- Pieces icon -->
+  <rect x="436" y="158" width="10" height="10" rx="2" fill="#7F9C81" opacity="0.6"/>
+  <rect x="450" y="162" width="8" height="8" rx="2" fill="#7F9C81" opacity="0.6"/>
+  <rect x="463" y="157" width="9" height="9" rx="2" fill="#7F9C81" opacity="0.6"/>
+
+  <!-- Key rule box -->
+  <rect x="40" y="180" width="480" height="50" rx="8" fill="#F7EEE3"/>
+  <text x="60" y="202" font-size="12" font-weight="bold" fill="#8E6A43">The rule:</text>
+  <text x="60" y="218" font-size="12" fill="#555A52">Introduce one new food every 3–5 days. Wait and watch for any reaction before adding the next.</text>
+
+  <!-- Footer note -->
+  <text x="280" y="258" text-anchor="middle" font-size="10" fill="#ABA79D">🧠 Analogy: think of texture progression like shifting car gears — smooth first, then gradually more grip.</text>
+  <text x="280" y="273" text-anchor="middle" font-size="10" fill="#ABA79D">Source: CDC · cdc.gov/infant-toddler-nutrition &amp; Mayo Clinic · mayoclinic.org</text>
+
+  <!-- Arrowhead marker -->
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#C79A6B"/>
+    </marker>
+  </defs>
+</svg>

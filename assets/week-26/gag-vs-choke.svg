@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+  <!-- Background -->
+  <rect width="560" height="300" rx="12" fill="#FFFDF9"/>
+  <text x="280" y="34" text-anchor="middle" font-size="15" font-weight="bold" fill="#2F332E">Gagging vs. Choking: Know the Difference</text>
+  <text x="280" y="52" text-anchor="middle" font-size="11" fill="#8E8A80">Gagging is normal and protective. Only choking is an emergency.</text>
+
+  <!-- Left panel: Gagging -->
+  <rect x="20" y="66" width="240" height="180" rx="10" fill="#EEF2EA" stroke="#7F9C81" stroke-width="1.5"/>
+  <text x="140" y="92" text-anchor="middle" font-size="14" font-weight="bold" fill="#566E58">Gagging (Normal)</text>
+  <!-- Simple face, tongue out -->
+  <circle cx="140" cy="130" r="30" fill="#F7EEE3" stroke="#7F9C81" stroke-width="1.5"/>
+  <ellipse cx="130" cy="124" rx="5" ry="6" fill="#2F332E"/>
+  <ellipse cx="150" cy="124" rx="5" ry="6" fill="#2F332E"/>
+  <path d="M128 140 Q140 148 152 140" fill="none" stroke="#7F9C81" stroke-width="2"/>
+  <!-- Tongue out -->
+  <ellipse cx="140" cy="150" rx="8" ry="6" fill="#C79A6B"/>
+  <!-- Sounds label -->
+  <text x="140" y="178" text-anchor="middle" font-size="11" fill="#555A52">Makes noise — coughing,</text>
+  <text x="140" y="193" text-anchor="middle" font-size="11" fill="#555A52">gagging sounds, tears</text>
+  <text x="140" y="210" text-anchor="middle" font-size="11" font-weight="bold" fill="#566E58">Watch + stay calm.</text>
+  <text x="140" y="225" text-anchor="middle" font-size="10" fill="#8E8A80">Tongue pushes food forward.</text>
+  <text x="140" y="238" text-anchor="middle" font-size="10" fill="#8E8A80">Protective reflex. Let it work.</text>
+
+  <!-- Right panel: Choking -->
+  <rect x="300" y="66" width="240" height="180" rx="10" fill="#FFF5F5" stroke="#C0392B" stroke-width="1.5"/>
+  <text x="420" y="92" text-anchor="middle" font-size="14" font-weight="bold" fill="#C0392B">Choking (Emergency)</text>
+  <!-- Simple face, distressed, no sound -->
+  <circle cx="420" cy="130" r="30" fill="#FDE8E8" stroke="#C0392B" stroke-width="1.5"/>
+  <ellipse cx="410" cy="124" rx="5" ry="6" fill="#2F332E"/>
+  <ellipse cx="430" cy="124" rx="5" ry="6" fill="#2F332E"/>
+  <!-- X mouth (can't cry) -->
+  <line x1="412" y1="142" x2="428" y2="148" stroke="#C0392B" stroke-width="2"/>
+  <line x1="428" y1="142" x2="412" y2="148" stroke="#C0392B" stroke-width="2"/>
+  <!-- Hands at throat symbol -->
+  <text x="420" y="172" text-anchor="middle" font-size="20">🤲</text>
+  <text x="420" y="193" text-anchor="middle" font-size="11" fill="#C0392B">Silent or very weak cry</text>
+  <text x="420" y="208" text-anchor="middle" font-size="11" fill="#C0392B">Blue lips, can't breathe</text>
+  <text x="420" y="225" text-anchor="middle" font-size="11" font-weight="bold" fill="#C0392B">Call 119 (Jakarta) now.</text>
+  <text x="420" y="240" text-anchor="middle" font-size="10" fill="#8E8A80">Airway blocked. Act fast.</text>
+
+  <!-- Footer -->
+  <text x="280" y="270" text-anchor="middle" font-size="10" fill="#ABA79D">🧠 Analogy: gagging is the door alarm; choking is the fire itself. One keeps you safe, one needs action.</text>
+  <text x="280" y="285" text-anchor="middle" font-size="10" fill="#ABA79D">Source: Mayo Clinic · mayoclinic.org/healthy-lifestyle/infant-and-toddler-health</text>
+</svg>
