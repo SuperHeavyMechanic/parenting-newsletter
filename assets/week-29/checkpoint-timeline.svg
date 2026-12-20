@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 280" width="540" height="280" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <rect width="540" height="280" rx="12" fill="#FFFDF9"/>
+  <text x="270" y="30" text-anchor="middle" font-size="15" font-weight="bold" fill="#2F332E">CDC Milestone Checkpoints</text>
+  <text x="270" y="48" text-anchor="middle" font-size="11" fill="#8E8A80">Josh just passed 6 months — 9 months is next (18 Mar 2027)</text>
+  <line x1="50" y1="140" x2="490" y2="140" stroke="#C79A6B" stroke-width="4"/>
+  <line x1="50" y1="140" x2="290" y2="140" stroke="#566E58" stroke-width="4"/>
+  <g font-size="12" text-anchor="middle">
+   <circle cx="50" cy="140" r="9" fill="#566E58"/><text x="50" y="172" fill="#555A52">2 mo</text><text x="50" y="188" font-size="10" fill="#8E8A80">18 Aug</text>
+   <circle cx="150" cy="140" r="9" fill="#566E58"/><text x="150" y="172" fill="#555A52">4 mo</text><text x="150" y="188" font-size="10" fill="#8E8A80">18 Oct</text>
+   <circle cx="250" cy="140" r="9" fill="#566E58"/><text x="250" y="172" fill="#555A52">6 mo</text><text x="250" y="188" font-size="10" fill="#8E8A80">18 Dec</text>
+   <circle cx="350" cy="140" r="9" fill="#FFFDF9" stroke="#C79A6B" stroke-width="3"/><text x="350" y="172" fill="#8E6A43" font-weight="bold">9 mo</text><text x="350" y="188" font-size="10" fill="#8E8A80">18 Mar</text>
+   <circle cx="450" cy="140" r="9" fill="#FFFDF9" stroke="#C79A6B" stroke-width="3"/><text x="450" y="172" fill="#555A52">12 mo</text><text x="450" y="188" font-size="10" fill="#8E8A80">18 Jun</text>
+  </g>
+  <rect x="268" y="95" width="44" height="22" rx="11" fill="#F7EEE3"/><text x="290" y="110" text-anchor="middle" font-size="11" fill="#8E6A43" font-weight="bold">Josh</text>
+  <text x="270" y="250" text-anchor="middle" font-size="11" fill="#555A52">Analogy: mile markers on a road trip — signposts to glance at, not deadlines.</text>
+</svg>

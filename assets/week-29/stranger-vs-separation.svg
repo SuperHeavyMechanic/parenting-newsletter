@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 280" width="540" height="280" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <rect width="540" height="280" rx="12" fill="#FFFDF9"/>
+  <text x="270" y="30" text-anchor="middle" font-size="15" font-weight="bold" fill="#2F332E">Stranger vs. Separation Anxiety</text>
+  <text x="270" y="48" text-anchor="middle" font-size="11" fill="#8E8A80">Two different, normal phases — both start showing up in the months ahead</text>
+  <rect x="30" y="70" width="230" height="150" rx="10" fill="#EEF2EA"/>
+  <text x="145" y="98" text-anchor="middle" font-size="13" font-weight="bold" fill="#566E58">Stranger anxiety</text>
+  <text x="145" y="124" text-anchor="middle" font-size="11" fill="#555A52">Wary or fussy around</text>
+  <text x="145" y="140" text-anchor="middle" font-size="11" fill="#555A52">unfamiliar people —</text>
+  <text x="145" y="156" text-anchor="middle" font-size="11" fill="#555A52">even with you in the room</text>
+  <text x="145" y="198" text-anchor="middle" font-size="10" fill="#8E8A80">"Who is this person?"</text>
+  <rect x="280" y="70" width="230" height="150" rx="10" fill="#F7EEE3"/>
+  <text x="395" y="98" text-anchor="middle" font-size="13" font-weight="bold" fill="#8E6A43">Separation anxiety</text>
+  <text x="395" y="124" text-anchor="middle" font-size="11" fill="#555A52">Distress when a trusted</text>
+  <text x="395" y="140" text-anchor="middle" font-size="11" fill="#555A52">caregiver leaves the room</text>
+  <text x="395" y="156" text-anchor="middle" font-size="11" fill="#555A52">or his sight</text>
+  <text x="395" y="198" text-anchor="middle" font-size="10" fill="#8E8A80">"Where did you go?"</text>
+  <text x="270" y="255" text-anchor="middle" font-size="11" fill="#555A52">Tip: a quick, cheerful goodbye works better than sneaking away.</text>
+</svg>

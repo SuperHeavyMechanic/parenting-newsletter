@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 280" width="540" height="280" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <rect width="540" height="280" rx="12" fill="#FFFDF9"/>
+  <text x="270" y="30" text-anchor="middle" font-size="15" font-weight="bold" fill="#2F332E">Mirror Play: "Who's That?"</text>
+  <text x="270" y="48" text-anchor="middle" font-size="11" fill="#8E8A80">Looking at himself is a 6-month social milestone</text>
+  <rect x="300" y="70" width="170" height="160" rx="12" fill="#EEF2EA" stroke="#566E58" stroke-width="3"/>
+  <circle cx="385" cy="140" r="30" fill="#E9D5BC"/><circle cx="375" cy="133" r="3" fill="#2F332E"/><circle cx="395" cy="133" r="3" fill="#2F332E"/><path d="M372 150 Q385 162 398 150" stroke="#2F332E" stroke-width="2" fill="none"/>
+  <text x="385" y="222" text-anchor="middle" font-size="10" fill="#566E58">reflection</text>
+  <circle cx="150" cy="140" r="38" fill="#E9D5BC"/><circle cx="137" cy="132" r="3.5" fill="#2F332E"/><circle cx="163" cy="132" r="3.5" fill="#2F332E"/><path d="M135 153 Q150 168 165 153" stroke="#2F332E" stroke-width="2" fill="none"/>
+  <text x="150" y="205" text-anchor="middle" font-size="11" fill="#8E6A43">Josh</text>
+  <path d="M195 140 L295 140" stroke="#C79A6B" stroke-width="2" marker-end="url(#a)"/>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8z" fill="#C79A6B"/></marker></defs>
+  <text x="270" y="262" text-anchor="middle" font-size="11" fill="#555A52">Always supervised, with a baby-safe unbreakable mirror at floor level</text>
+</svg>

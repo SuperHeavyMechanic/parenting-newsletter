@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 280" width="540" height="280" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <rect width="540" height="280" rx="12" fill="#FFFDF9"/>
+  <text x="270" y="30" text-anchor="middle" font-size="15" font-weight="bold" fill="#2F332E">Taking Turns Making Sounds</text>
+  <text x="270" y="48" text-anchor="middle" font-size="11" fill="#8E8A80">A 6-month language milestone: a "conversation" with no words</text>
+  <rect x="50" y="80" width="150" height="46" rx="23" fill="#EEF2EA" stroke="#7F9C81"/><text x="125" y="108" text-anchor="middle" font-size="13" fill="#566E58">Dad: "Ba-ba-ba?"</text>
+  <rect x="340" y="140" width="150" height="46" rx="23" fill="#F7EEE3" stroke="#C79A6B"/><text x="415" y="168" text-anchor="middle" font-size="13" fill="#8E6A43">Josh: "Aaah-ba!"</text>
+  <rect x="50" y="200" width="150" height="46" rx="23" fill="#EEF2EA" stroke="#7F9C81"/><text x="125" y="228" text-anchor="middle" font-size="13" fill="#566E58">Dad: smile + repeat</text>
+  <path d="M205 103 L335 150" stroke="#8E8A80" stroke-dasharray="4 4" fill="none"/>
+  <path d="M335 175 L205 215" stroke="#8E8A80" stroke-dasharray="4 4" fill="none"/>
+  <text x="270" y="268" text-anchor="middle" font-size="11" fill="#555A52">Analogy: playing catch — you throw a sound, he throws one back. Pause and wait for his turn.</text>
+</svg>

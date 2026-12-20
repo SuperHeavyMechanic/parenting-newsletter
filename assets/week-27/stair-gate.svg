@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 280" width="540" height="280" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <rect width="540" height="280" rx="12" fill="#FFFDF9"/>
+  <text x="270" y="30" text-anchor="middle" font-size="15" font-weight="bold" fill="#2F332E">Stair Gates: Top and Bottom</text>
+  <text x="270" y="48" text-anchor="middle" font-size="11" fill="#8E8A80">The top gate should attach to the wall, not just press between posts</text>
+  <polygon points="60,230 160,230 160,200 220,200 220,170 280,170 280,140 340,140 340,110 400,110 400,230" fill="#F7EEE3" stroke="#C79A6B" stroke-width="2"/>
+  <rect x="396" y="62" width="8" height="48" fill="#566E58"/>
+  <line x1="372" y1="72" x2="400" y2="72" stroke="#566E58" stroke-width="3"/><line x1="372" y1="88" x2="400" y2="88" stroke="#566E58" stroke-width="3"/><line x1="372" y1="104" x2="400" y2="104" stroke="#566E58" stroke-width="3"/>
+  <text x="372" y="60" text-anchor="end" font-size="11" fill="#566E58" font-weight="bold">TOP gate</text>
+  <text x="372" y="72" text-anchor="end" font-size="10" fill="#555A52"> </text>
+  <rect x="156" y="180" width="8" height="48" fill="#7F9C81"/>
+  <text x="150" y="176" text-anchor="end" font-size="11" fill="#566E58" font-weight="bold">BOTTOM gate</text>
+  <text x="270" y="262" text-anchor="middle" font-size="11" fill="#555A52">Analogy: a lock on the door of a room you don't want him wandering into alone</text>
+</svg>
